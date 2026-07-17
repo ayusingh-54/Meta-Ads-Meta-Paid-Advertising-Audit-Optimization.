@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+*.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Node (optional tooling)
+node_modules/
+
+# Generated runtime outputs (not part of the package)
+ad-assets/
+product-photos/
+brand-profile.json
+campaign-brief.md
+report-data.json
+generation-manifest.json
+format-report.md
+META-REPORT.html
+demo-report.html
